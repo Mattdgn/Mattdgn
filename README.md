@@ -1,6 +1,6 @@
 [![GM, I’m Matt. A toy plane sits on my desk overlooking the Golden Gate Bridge.](./mattdgn-github-banner.png)](https://gmgm.fr/)
 
-<h3 align="center"><a href="https://gmgm.fr/#nomu" title="What I’m working on at Nomu"><img src="./assets/now-building.svg" alt="Now building" width="345"></a></h3>
+<h3 align="center"><a href="https://gmgm.fr/#nomu" title="What I’m working on at Nomu"><img src="./assets/now-im-building.svg" alt="Now I’m building" width="345"></a></h3>
 
 <p align="center">
   <a href="https://nomu.store/" title="Visit Nomu">
