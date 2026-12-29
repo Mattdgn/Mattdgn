@@ -5,7 +5,8 @@
     <path d="M5 3h42l6 6v42q0 2-2 2H5q-2 0-2-2V5q0-2 2-2Z" fill="currentColor" />
     <path d="M13 3h30v17q0 2-2 2H15q-2 0-2-2Z" fill="#22202a" />
     <path d="M22 3h21v15q0 2-2 2H24q-2 0-2-2Z" fill="#d0c8cc" stroke-width="1.5" />
-    <path d="M34 6h5v11h-5z" fill="#302b31" stroke="none" />
+    <g transform="translate(24.6 5.25)" stroke="none"><path d="M.8.8v10.5H10" fill="none" stroke="#291d31" stroke-width=".92"/><path d="M2.4 10V6h1.7v4Zm2.6 0V3.9h1.7V10Zm2.6 0V1h1.7v9Z" fill="#291d31"/></g>
+    <path d="M37 6h3v11h-3z" fill="#302b31" stroke="none" />
     <path d="M10 53V28q0-3 3-3h30q3 0 3 3v25" fill="#fffdf5" />
     <path d="M10 46h36v6H10Z" fill="currentColor" stroke="none" />
     <path d="M6 48h1m42 0h1" stroke-width="1.5" stroke-linecap="round" />
