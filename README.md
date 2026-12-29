@@ -1,8 +1,14 @@
 [![GM, I’m Matt. A toy plane sits on my desk overlooking the Golden Gate Bridge.](./mattdgn-github-banner.png)](https://gmgm.fr/)
 
+<h3 align="center"><a href="https://gmgm.fr/#nomu" title="What I’m working on at Nomu"><img src="./assets/now-building.svg" alt="Now building" width="345"></a></h3>
+
 <p align="center">
-  At 13, I ran a <a href="https://gmgm.fr/#story" title="How I got into coding"><img src="./assets/minecraft.svg" alt="Minecraft server" width="135" align="absmiddle"></a><br>
-  Now I’m building <a href="https://nomu.store/" title="Nomu · From prompt to product"><img src="./assets/nomu.svg" alt="Nomu" width="61" align="absmiddle"></a>.
+  <a href="https://nomu.store/" title="Visit Nomu">
+    <picture>
+      <source media="(max-width: 580px), (min-width: 768px) and (max-width: 914px)" srcset="./assets/nomu-mobile.webp" width="365">
+      <img src="./assets/nomu.webp" width="94%" alt="Nomu. From prompt to product. A sketch of our MonkeDAO plush next to @Mr_SOL’s photo of the finished toy. Visit nomu.store.">
+    </picture>
+  </a>
 </p>
 
 <h3 align="center"><a href="https://github.com/Mattdgn?tab=repositories" title="View all my repositories"><img src="./assets/repos.svg" alt="My famous repos" width="345"></a></h3>
