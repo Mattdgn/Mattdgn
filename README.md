@@ -5,7 +5,7 @@
   Now I’m building <a href="https://nomu.store/" title="Nomu · From prompt to product"><img src="./assets/nomu.svg" alt="Nomu" width="61" align="absmiddle"></a>.
 </p>
 
-<h3 align="center"><a href="https://github.com/Mattdgn?tab=repositories" title="View all my repositories"><img src="./assets/repos.svg" alt="My famous repo" width="345"></a></h3>
+<h3 align="center"><a href="https://github.com/Mattdgn?tab=repositories" title="View all my repositories"><img src="./assets/repos.svg" alt="My famous repos" width="345"></a></h3>
 
 <p align="center">
   <a href="https://github.com/Mattdgn/pm-amm" title="I turned Paradigm’s prediction market paper into a Solana program."><picture><source media="(max-width: 520px)" srcset="./assets/pm-amm.svg" width="42%"><img src="./assets/pm-amm.svg" width="23%" alt="pm-amm · A prediction market AMM on Solana"></picture></a>
