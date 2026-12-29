@@ -1,16 +1,17 @@
-[![GM, I’m Matt. A toy plane sits on my desk overlooking the Golden Gate Bridge. Visit gmgm.fr.](./mattdgn-github-banner.png)](https://gmgm.fr/)
+[![GM, I’m Matt. A toy plane sits on my desk overlooking the Golden Gate Bridge.](./mattdgn-github-banner.png)](https://gmgm.fr/)
 
 <p align="center">
-  At 13, I ran a <a href="https://gmgm.fr/#story" title="How I got into coding"><img src="./assets/minecraft.svg" alt="Minecraft server" width="135" align="absmiddle"></a> from&nbsp;my&nbsp;bedroom&nbsp;in&nbsp;Brittany.<br>
-  Now I’m building <a href="https://nomu.store/" title="Nomu · From prompt to product"><img src="./assets/nomu.svg" alt="Nomu" width="61" align="absmiddle"></a>. We’ve made jackets&nbsp;for&nbsp;Solana and plushies&nbsp;for&nbsp;MonkeDAO.
+  At 13, I ran a <a href="https://gmgm.fr/#story" title="How I got into coding"><img src="./assets/minecraft.svg" alt="Minecraft server" width="135" align="absmiddle"></a><br>
+  Now I’m building <a href="https://nomu.store/" title="Nomu · From prompt to product"><img src="./assets/nomu.svg" alt="Nomu" width="61" align="absmiddle"></a>.
 </p>
 
-<h3 align="center"><a href="https://gmgm.fr/#work" title="Load a disk on gmgm.fr"><img src="./assets/quests.svg" alt="Side quests" width="345"></a></h3>
+<h3 align="center"><a href="https://github.com/Mattdgn?tab=repositories" title="View all my repositories"><img src="./assets/repos.svg" alt="My famous repo" width="345"></a></h3>
 
 <p align="center">
-  <a href="https://github.com/Mattdgn/pm-amm" title="I turned Paradigm’s prediction market paper into a Solana program."><picture><source media="(max-width: 520px)" srcset="./assets/pm-amm.svg" width="31%"><img src="./assets/pm-amm.svg" width="26%" alt="pm-AMM · A prediction market AMM on Solana"></picture></a>
-  <a href="https://github.com/Mattdgn/payce_ethg_cannes" title="Send USDC by text. We built Payce in 48 hours at ETHGlobal Cannes."><picture><source media="(max-width: 520px)" srcset="./assets/payce.svg" width="31%"><img src="./assets/payce.svg" width="26%" alt="Payce · Send USDC to a phone number"></picture></a>
-  <a href="https://github.com/Mattdgn/workshop_elizaos_42blockchain" title="I ran a workshop at 42 Paris on building an ElizaOS plugin."><picture><source media="(max-width: 520px)" srcset="./assets/elizaos.svg" width="31%"><img src="./assets/elizaos.svg" width="26%" alt="ElizaOS · My 42Blockchain workshop at 42 Paris"></picture></a>
+  <a href="https://github.com/Mattdgn/pm-amm" title="I turned Paradigm’s prediction market paper into a Solana program."><picture><source media="(max-width: 520px)" srcset="./assets/pm-amm.svg" width="42%"><img src="./assets/pm-amm.svg" width="23%" alt="pm-amm · A prediction market AMM on Solana"></picture></a>
+  <a href="https://github.com/Mattdgn/payce_ethg_cannes" title="Send USDC by text. We built Payce in 48 hours at ETHGlobal Cannes."><picture><source media="(max-width: 520px)" srcset="./assets/payce.svg" width="42%"><img src="./assets/payce.svg" width="23%" alt="Payce · Send USDC to a phone number"></picture></a>
+  <a href="https://github.com/Mattdgn/42_Cub3D" title="I built a 3D maze with raycasting at 42."><picture><source media="(max-width: 520px)" srcset="./assets/cub3d.svg" width="42%"><img src="./assets/cub3d.svg" width="23%" alt="Cub3D · Explore a 3D maze built with raycasting"></picture></a>
+  <a href="https://github.com/Mattdgn/42_so_long" title="Grab everything, dodge the monsters and find the exit."><picture><source media="(max-width: 520px)" srcset="./assets/so-long.svg" width="42%"><img src="./assets/so-long.svg" width="23%" alt="So Long · A turn-based 2D game with MiniLibX"></picture></a>
 </p>
 
 <h3 align="center"><a href="https://gmgm.fr/#contact" title="Send me an email or book a call"><img src="./assets/hello.svg" alt="Say hi" width="345"></a></h3>
